@@ -25,7 +25,7 @@ The supplied JSON files contain **15 clients, 45 deals, 14 markets, 69 feedback 
 
 `page.tsx` uses `api.ts` to call FastAPI. `main.py` handles the four required routes (`GET /clients`, `GET /clients/{id}`, `GET /clients/{id}/recommendations`, `POST /feedback`). It delegates recommendation processing to `service.py`, which coordinates the specialist modules below.
 
-## 3. Recommendation pipeline — Part A and Part B
+## 3. Recommendation pipeline - Part A and Part B
 
 ```mermaid
 flowchart TD
