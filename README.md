@@ -1,4 +1,4 @@
-# STR Search — Client Deal Recommendations
+# STR Search - Client Deal Recommendations
 
 An acquisitions-rep workspace for showing fewer, better-fit short-term rental properties. Built with Next.js, React, TypeScript, Tailwind CSS, locally adapted shadcn/ui primitives, FastAPI and SQLite. No external API keys required.
 
