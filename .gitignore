@@ -1,0 +1,7 @@
+node_modules
+.next
+__pycache__
+*.pyc
+.pytest_cache
+feedback.db
+next-env.d.ts

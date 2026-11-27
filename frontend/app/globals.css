@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root { color-scheme: light; }
+body { @apply bg-paper text-ink antialiased; font-family: Arial, Helvetica, sans-serif; }
+.client-sidebar { background: #fff; border-right: 1px solid #dce5ed; }
+.brand { display:flex; align-items:center; gap:8px; }
+.brand-mark { display:inline-grid; place-items:center; width:34px; height:34px; border-radius:10px; background:#087d8b; color:white; font-size:24px; }
+.main-workspace { max-width: 1260px; margin-inline:auto; width:100%; }
+.profile-panel { background:white; border:1px solid #dce5ed; border-radius:16px; padding:24px; }
+.eyebrow { font-size:11px; text-transform:uppercase; letter-spacing:.09em; font-weight:700; color:#087583; }
+.profile-facts p { padding:12px 14px; border-radius:8px; background:#f2f7fa; }
+.metric-panel { border-radius:14px; }
+.deal-panel { border-radius:16px; box-shadow:0 3px 12px #18364b08; }
+.cash-panel { background:#eaf7f6; border-radius:12px; padding:12px 16px; color:#11616b; }
+.scenario-table { border-collapse:separate; border-spacing:0; border:1px solid #dce5ed; border-radius:12px; overflow:hidden; font-variant-numeric:tabular-nums; }
+.scenario-table th,.scenario-table td { padding:12px 9px; }
+.scenario-table th { background:#f2f7fa; }
+.scenario-table tbody tr+tr td { border-top:1px solid #dce5ed; }
+.scenario-table tbody tr:first-child td:not(:first-child) { font-weight:700; color:#087583; }
+.why-panel { background:#eff8f8; padding:14px 16px; border-radius:10px; border-left:3px solid #087d8b; }
+.feedback-panel input { background:white; }
+@media(max-width:640px) { .profile-panel {padding:16px;} .scenario-table th,.scenario-table td {padding:8px 4px;font-size:11px;} }
