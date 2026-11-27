@@ -48,7 +48,7 @@ flowchart TD
     Y --> V
 ```
 
-### Part A — Recommendation engine
+### Part A - Recommendation engine
 
 **1. Financial calculations (`deal_math.py`).** When a representative selects a client, `service.py` evaluates all 45 deals using that client's down-payment and co-hosting rates. Cash needed = purchase price × down-payment rate + purchase price × closing-cost rate + setup costs × 1.10. Annual debt service is calculated using a 30-year fixed mortgage on the remaining loan principal. For each supplied low/mid/high revenue estimate, cash flow = revenue − operating expenses − revenue × co-hosting rate − debt service; CoC = cash flow / cash needed × 100%. The results show how much cash the client needs and what annual return they could receive under each scenario.
 
@@ -56,7 +56,7 @@ flowchart TD
 
 **3. Ranking calculation (`ranking.py`).** Eligible deals receive a financial focus score (F) using percentiles: cash flow = 70% mid-CoC + 30% low-CoC percentiles; tax savings = year-one tax savings / cash invested; appreciation = expected annual price growth / cash invested; lifestyle = low-case cash flow (each of the latter three converted to a percentile). Personal fit is calculated as 35% setting + 25% market + 20% wow factors + 10% renovation fit + 10% turnkey fit. First-, second- and third-choice settings score 1.0, 0.6 and 0.25. The final score is 0.55 × F + 0.45 × Fit + behavioural adjustment (0.30 × F + 0.70 × Fit + adjustment for lifestyle). The dashboard displays the top five, remaining ranked deals, explanations and exclusions.
 
-### Part B — Client intelligence and market discovery
+### Part B - Client intelligence and market discovery
 
 ```mermaid
 flowchart LR
