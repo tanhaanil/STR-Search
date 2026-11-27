@@ -4,11 +4,9 @@ An acquisitions-rep workspace for showing fewer, better-fit short-term rental pr
 
 ## 1. Run the application
 
-Run locally on Windows with Python 3.11 and Node.js/npm: `start-windows.cmd` from the project root.
+The application is deployed on Vercel and accessible through the following link:
 
-- Frontend: [http://localhost:3000](http://localhost:3000) | API documentation: [http://localhost:8000/docs](http://localhost:8000/docs)
-- Backend tests (from `backend`, after installing dependencies): `.\.venv\Scripts\python.exe -m pytest -q`
-- Local execution is the current setup; automated test results have not been independently confirmed. Vercel frontend deployment is planned, not completed; FastAPI hosting and persistent database storage must be configured separately.
+**Live Application:** [https://str-search.vercel.app/](https://str-search.vercel.app/)
 
 ## 2. System architecture and data flow
 
