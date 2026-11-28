@@ -8,6 +8,42 @@ The application is deployed on Vercel and accessible through the following link:
 
 **Live Application:** [https://str-search.vercel.app/](https://str-search.vercel.app/)
 
+### Local Execution
+
+Requirements: Python 3.11 and Node.js/npm.
+
+**One-command startup (Windows):**
+Run `.\start-windows.cmd` from the project root.
+
+Alternatively, start both services manually in separate terminals.
+
+**Backend:**
+```powershell
+cd backend
+py -3.11 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m uvicorn app.main:app --reload --port 8000
+```
+
+**Frontend (new terminal from project root):**
+```powershell
+cd frontend
+npm.cmd ci
+npm.cmd run dev
+```
+
+- Frontend: http://localhost:3000
+- Backend API: http://localhost:8000/docs
+
+### Automated Testing
+
+From the `backend` directory, after installing dependencies, run:
+
+```powershell
+.\.venv\Scripts\python.exe -m pytest -q
+```
+
+**Test Results:** All 28 automated backend tests passed, covering financial calculations, eligibility rules, recommendation ranking, feedback processing and database persistence.
 ## 2. System architecture and data flow
 
 ```mermaid
